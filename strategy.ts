@@ -26,6 +26,7 @@
 // immediate exit if the dev sells, and a hard time stop a few slots
 // after the fill. One add-on tranche is allowed when price has moved up
 // after entry and the dev still holds.
+// Patience here is mostly about not trading; the few entries that clear the bar deserve room to breathe, but only a little.
 
 import type {
   Batch,
